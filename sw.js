@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ffxii-ue-gear-20261216-ttue-data';
+const CACHE_NAME = 'ffxii-ue-gear-20261217-holy-hastega-provisioner';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
