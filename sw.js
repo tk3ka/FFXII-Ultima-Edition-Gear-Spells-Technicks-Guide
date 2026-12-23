@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ffxii-ue-gear-20261220-dark-mimic-ondore';
+const CACHE_NAME = 'ffxii-ue-gear-20261222-mug-technick';
 const FILES = ['./', './index.html', './manifest.webmanifest', './icon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(FILES)));
